@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FutureRoute AI</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <h1>FutureRoute AI</h1>
+
+        <p class="subtitle">
+            AI Career Recommendation System
+        </p>
+
+        <!-- Upload Section -->
+
+        <div class="upload-section">
+
+            <input type="file"
+                   id="resumeFile">
+
+            <button onclick="uploadResume()">
+
+                Analyze Resume
+
+            </button>
+
+        </div>
+
+        <!-- Dashboard -->
+
+        <div class="dashboard">
+
+            <div class="card">
+
+                <h2>Resume Score</h2>
+
+                <div id="scoreBox">
+                    0/100
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Skills Found</h2>
+
+                <div id="skillsBox">
+                    No skills
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Top Career Match</h2>
+
+                <div id="topCareer">
+                    No prediction
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Career Results -->
+
+        <div id="result">
+
+        </div>
+
+        <!-- Chart -->
+
+        <div class="chart-container">
+
+            <canvas id="skillChart">
+
+            </canvas>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

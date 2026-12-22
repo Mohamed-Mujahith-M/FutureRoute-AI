@@ -19,7 +19,7 @@ async function uploadResume() {
 
     const response = await fetch(
 
-        "https://futureroute-ai.onrender.com",
+        "https://futureroute-ai.onrender.com/upload-resume/",
 
         {
             method: "POST",
